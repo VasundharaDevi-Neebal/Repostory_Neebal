@@ -11,5 +11,6 @@ test('Verify Login', async ({ page }) => {
     await login.login("Admin", "admin123");
 
     await expect(page).toHaveURL(/dashboard/);
+    console.log("updated a file");
 
 });
